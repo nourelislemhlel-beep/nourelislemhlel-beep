@@ -14,6 +14,22 @@ Je suis étudiante en **Business Intelligence (BI)** à l'ESEN, passionnée par 
 Ce dépôt présente mon parcours académique, mes compétences techniques, mes travaux pratiques, mes projets universitaires et les différentes connaissances acquises durant ma formation.
 
 ---
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nourelislemhlel-beep&show_icons=true&theme=tokyonight" />
+</p>
+
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nourelislemhlel-beep&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nourelislemhlel-beep&theme=tokyonight" />
+</p>
 
 ## 🎓 Formation académique
 
@@ -24,7 +40,12 @@ Ce dépôt présente mon parcours académique, mes compétences techniques, mes 
 - Acquisition de compétences en programmation, bases de données, statistiques et systèmes d'information .
 
 ---
+## 📫 Me contacter
 
+- **GitHub :** (https://github.com/nourelislemhlel-beep)
+- **LinkedIn :** (https://www.linkedin.com/in/hlel-nour-el-islem-27b288374/)
+
+   
 ## 💻 Compétences techniques
 
 ### Langages de programmation
@@ -154,10 +175,6 @@ Technologies : HTML, CSS, JavaScript.
 
 ---
 
-## 📫 Me contacter
-
-- **GitHub :** (https://github.com/nourelislemhlel-beep)
-- **LinkedIn :** (https://www.linkedin.com/in/hlel-nour-el-islem-27b288374/)
 
 ---
 

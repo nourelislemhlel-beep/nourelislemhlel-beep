@@ -19,12 +19,12 @@ Ce dépôt présente mon parcours académique, mes compétences techniques, mes 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nourelislemhlel-beep&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nourelislemhlel-beep&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats">
 </p>
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nourelislemhlel-beep&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nourelislemhlel-beep&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most Used Languages">
 </p>
 
 <p align="center">
